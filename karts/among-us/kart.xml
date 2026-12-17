@@ -7,7 +7,7 @@
       minimap-icon-file = "Icon.png"
       shadow-file       = "ShadowTexture.png"
       random-wheel-rot  = "false"
-      groups            = "Add-Ons"
+      groups            = "Add-Ons VIP"
       rgb               = "1.00 1.00 1.00" >
   <sounds engine = "small"/>
   <animations left = "0"
@@ -25,5 +25,5 @@
     <nitro-emitter-a position = "-0.431000 0.310000 -0.300000" />
     <nitro-emitter-b position = "0.435000 0.306000 -0.300000" />
   </nitro-emitter>
-  <hat offset="0.0 0.16 0.0"/>
+<hat offset="0.0 0.30 -0.06"/>
 </kart>
