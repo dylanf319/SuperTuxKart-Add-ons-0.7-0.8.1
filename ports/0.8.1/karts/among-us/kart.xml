@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14368 -->
+<kart name              = "Among Us"
+      version           = "2"
+      model-file        = "among us.b3d"
+      icon-file         = "MenuIcon.png"
+      minimap-icon-file = "Icon.png"
+      shadow-file       = "ShadowTexture.png"
+      random-wheel-rot  = "false"
+      groups            = "Add-Ons VIP"
+      rgb               = "1.00 1.00 1.00" >
+  <sounds engine = "small"/>
+  <animations left = "0"
+              straight = "20"
+              right = "40"
+              start-jump = "82"
+              end-jump = "209"
+              start-winning = "210"
+              start-winning-loop = "235"
+              end-winning = "290"
+              start-losing = "304"
+              start-losing-loop = "356"
+              end-losing = "361"/>
+  <nitro-emitter>
+    <nitro-emitter-a position = "-0.431000 0.310000 -0.300000" />
+    <nitro-emitter-b position = "0.435000 0.306000 -0.300000" />
+  </nitro-emitter>
+<hat offset="0.0 0.30 -0.06"/>
+</kart>
