@@ -1,0 +1,14 @@
+<!--
+
+"An unexpected surprise" by Snabisch
+License: CC-BY 4.0
+from https://opengameart.org/content/an-unexpected-surprise
+
+-->
+
+<?xml version="1.0"?>
+<music title    = "An unexpected surprise (sped up)"
+       composer = "Snabisch"
+       file     = "an_unexpected_surprise_sped_up.ogg"
+       gain     = "1.75"
+/>

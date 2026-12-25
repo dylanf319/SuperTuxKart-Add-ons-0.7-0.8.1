@@ -1,0 +1,14 @@
+Released under GNU GPL
+Name: Northern Village
+Author: P1ngvin
+Music - voc_night_alt.ogg - "VOC Night Alt" by SuperTux
+all textures taken from stk and editied by P1ngvin (me)
+v1: first release
+
+v2: hotfix (reverse race)
+
+v3: final (changed some textures)
+
+v4: absolutely final (added missing music)
+
+Port for 0.8.1 made by dylanf319

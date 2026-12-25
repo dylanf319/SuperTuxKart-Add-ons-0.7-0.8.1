@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<track  name           = "Tux Stadium"
+        version        = "5"
+        groups         = "Add-Ons"
+        designer       = "P1ngvin"
+        music          = "fever_stadium.music"
+        screenshot     = "tux-stadium-sshot.png"
+        smooth-normals = "false"
+        reverse        = "N"
+>
+</track>

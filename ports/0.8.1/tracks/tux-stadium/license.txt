@@ -1,0 +1,10 @@
+Released under CC-BY 4.0
+Name: Tux Stadium
+Author: P1ngvin
+Music - fever_stadium_bpm165.ogg, fever_stadium_climax_bpm180.ogg  - "Fever Stadium" by MintoDog from https://opengameart.org/content/fever-stadium, license: CC0
+all textures taken from stk and editied by P1ngvin
+v1: first release
+
+v2: added more lights, skyscrapper from night megapolis by p1ngvin (me)
+
+Port for 0.8.1 made by dylanf319

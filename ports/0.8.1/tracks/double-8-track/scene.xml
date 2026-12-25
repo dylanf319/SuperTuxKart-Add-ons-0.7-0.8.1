@@ -1,0 +1,439 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<scene>
+  <track model="double8track_track.b3d" x="0" y="0" z="0">
+    <static-object model="lantern_LODx.b3d" xyz="-7.87 67.00 13.26" hpr="-0.0 180.0 -0.0" scale="0.70 0.70 0.78"/>
+    <static-object model="lantern_LODx.b3d" xyz="6.76 67.00 14.08" hpr="-0.0 180.0 -0.0" scale="0.70 0.70 0.78"/>
+    <static-object model="stklib_logBarrier_a_main.b3d" xyz="-11.43 63.54 16.85" hpr="-0.0 -90.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="stklib_logBarrier_a_main.b3d" xyz="10.45 63.54 16.85" hpr="-0.0 -90.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-105.35 27.96 226.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_distance="350.0" lod_group="PineTree_a" model="stklib_lowPineTree_a_main.b3d" xyz="60.00 0.00 0.00" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-122.18 28.72 211.81" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-143.49 32.00 232.83" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-113.46 35.42 246.85" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-151.77 41.95 252.87" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-182.29 46.95 239.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-196.38 51.41 266.92" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-161.78 58.82 279.28" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-208.98 45.32 227.64" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-178.34 35.77 214.29" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-150.42 29.89 209.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-218.64 34.28 191.85" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-241.30 45.07 213.95" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-254.58 53.19 240.39" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-244.42 64.94 272.28" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-209.53 68.82 293.94" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-283.79 76.73 294.61" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-294.47 72.40 253.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-278.72 60.88 206.17" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-306.35 67.67 227.27" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-232.43 38.40 163.08" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-272.41 48.96 164.97" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-194.33 24.23 166.86" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-173.23 23.43 189.48" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-200.96 21.33 138.89" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-247.14 35.90 134.74" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-212.40 24.82 111.43" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-284.15 37.60 53.81" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-239.26 24.10 65.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-291.94 37.78 5.21" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-246.43 22.91 22.30" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-422.65 84.95 27.27" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-403.08 90.08 47.14" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-430.03 89.29 63.24" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-382.87 79.51 72.92" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-426.51 91.53 91.47" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-471.62 104.66 44.53" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-389.86 75.57 -12.92" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-369.65 67.08 18.39" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-353.10 60.89 -35.72" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-315.66 48.58 -26.70" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-386.82 76.04 -83.38" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-437.07 93.50 -100.07" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-335.56 66.14 -109.03" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-400.31 90.98 -149.22" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-335.07 70.94 -153.33" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-392.74 85.30 -114.33" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-329.22 50.85 -75.77" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-275.10 35.68 -75.70" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-280.29 41.22 -116.72" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-244.47 26.50 -42.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-229.39 24.12 -106.09" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-273.14 45.20 -173.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-278.95 57.78 -213.38" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-339.39 79.65 -208.81" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-399.97 97.20 -212.78" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-307.79 72.00 -249.81" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-360.32 91.69 -265.57" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-315.37 81.05 -284.65" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-399.63 103.33 -246.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-319.45 91.73 -352.68" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-282.59 80.52 -332.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-320.07 85.02 -327.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-367.04 97.53 -316.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-286.16 99.73 -387.78" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-270.15 92.39 -359.61" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-277.06 76.75 -309.56" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-241.23 64.26 -296.96" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-200.96 73.24 -325.87" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-229.62 79.84 -350.08" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-237.28 79.57 -320.43" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-233.62 96.68 -388.45" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-197.79 90.27 -383.76" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-202.24 102.48 -421.31" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-189.15 81.35 -351.14" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-157.52 96.02 -420.57" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-150.11 83.96 -353.36" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-148.43 81.83 -383.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-97.95 74.83 -369.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-119.90 61.99 -329.88" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-73.64 57.06 -338.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-14.65 31.67 -269.65" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="5.86 37.52 -303.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-25.52 44.11 -326.23" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="13.48 53.95 -338.50" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="9.70 69.68 -387.58" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-37.14 72.26 -411.94" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-37.06 62.90 -370.56" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="39.70 90.25 -441.47" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-36.90 103.09 -479.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="36.40 107.27 -477.91" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-21.25 94.12 -443.94" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="97.41 35.52 -306.57" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="101.11 35.87 -255.42" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="164.02 36.61 -261.45" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="164.02 64.12 -333.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="174.99 33.59 -213.72" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="101.46 20.83 -222.31" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="52.24 29.30 -277.17" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="85.18 64.68 -363.45" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="156.02 86.70 -391.49" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="101.16 85.15 -414.91" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="211.34 63.27 -293.09" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="217.02 76.19 -340.03" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="207.88 94.16 -388.21" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="264.31 95.60 -376.75" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="288.53 83.43 -329.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="260.16 68.57 -285.43" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="209.63 45.71 -244.41" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="147.40 52.79 -297.90" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="315.70 98.26 -361.96" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="246.31 63.48 -187.98" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="269.80 57.66 -223.91" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="212.26 31.57 -145.76" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="335.73 59.37 -91.04" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="305.13 60.03 -172.17" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="377.40 91.53 -188.93" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="338.26 83.55 -232.52" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="271.93 51.80 -140.70" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="404.76 85.42 -144.26" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="404.59 89.40 -75.07" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="341.61 70.72 -142.68" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="342.59 89.30 -292.96" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-105.35 27.96 226.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="391.33 103.77 -254.18" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="293.49 72.53 -254.53" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="452.10 104.84 -106.54" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="337.12 68.00 -56.55" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="451.36 85.86 -50.12" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="384.90 84.81 -12.75" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="404.50 80.28 -43.69" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="474.64 101.77 9.91" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="471.58 104.91 -25.93" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="420.24 90.27 12.44" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="429.60 90.59 -16.92" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="472.35 102.06 48.17" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="429.60 94.10 39.03" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="354.02 65.79 15.92" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="384.44 71.52 38.04" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="243.93 43.22 -83.03" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="291.98 58.75 90.78" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="329.75 59.63 73.17" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="355.81 74.38 96.79" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="404.82 87.29 85.76" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="454.44 99.11 87.90" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="245.86 47.06 95.87" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="211.55 29.88 114.55" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="244.63 34.88 139.05" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="280.77 52.54 117.00" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="362.33 81.26 140.34" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="320.37 61.87 122.27" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="412.47 96.36 130.39" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="398.38 95.14 179.39" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="335.89 77.90 167.14" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="280.39 60.61 161.75" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="204.08 36.08 154.25" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="238.93 58.09 186.45" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="283.92 66.95 200.12" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="439.17 106.68 158.66" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="308.62 88.07 234.08" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="332.76 81.51 202.83" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="320.64 96.55 281.12" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="358.13 101.43 319.71" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="351.74 95.58 255.25" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="389.10 103.73 243.61" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="378.69 106.47 289.56" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="167.61 50.94 202.66" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="201.60 53.45 243.39" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="141.57 46.58 237.57" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="108.49 24.88 210.01" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="240.50 59.10 271.88" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="272.05 83.64 300.98" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="209.87 82.26 300.36" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="296.13 94.82 330.32" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="247.73 95.65 332.46" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="285.10 104.48 360.03" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="333.49 109.58 364.01" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="165.23 65.31 276.71" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="118.92 62.97 279.65" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="164.50 73.84 315.30" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="197.21 88.39 334.78" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="230.66 106.68 360.14" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="244.26 105.86 388.81" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="115.98 91.10 325.59" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="151.64 88.05 357.94" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="188.02 104.03 381.46" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="175.39 104.17 416.63" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="106.30 88.17 382.78" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="123.12 97.59 417.24" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="68.93 68.11 344.80" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="39.52 95.18 429.07" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="53.49 102.79 469.13" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-11.56 83.73 396.11" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-64.12 87.55 390.59" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-139.61 91.42 390.53" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-108.97 102.05 424.44" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-38.33 102.98 448.74" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-72.64 110.88 469.56" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-21.49 71.16 359.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="38.15 81.24 373.11" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-106.55 71.30 337.48" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-170.34 78.66 336.76" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-250.06 93.05 334.89" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-234.74 99.68 369.86" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-200.80 102.43 401.77" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-115.41 59.37 297.04" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-59.08 54.70 329.07" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="75.49 92.58 400.35" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="135.01 109.47 451.90" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="2.21 110.21 466.74" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-41.42 97.79 416.44" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-164.89 105.32 426.37" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-186.20 88.23 361.95" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-171.39 66.82 308.24" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-300.48 102.42 353.94" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-363.49 96.55 289.49" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-355.22 104.30 334.51" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-360.08 87.65 236.82" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-365.92 91.81 200.93" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-401.85 106.90 244.61" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-420.00 101.24 190.10" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-377.58 86.81 146.41" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-433.63 101.95 140.90" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="PineTree_a" xyz="-420.77 102.18 162.95" hpr="0.0 -0.0 0.0" scale="2.91 2.91 2.91"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="8.78 64.13 54.96" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-21.72 64.02 92.65" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-59.87 59.77 90.33" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-11.88 63.53 43.83" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="9.95 63.89 39.80" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-57.42 44.40 30.16" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-75.34 46.33 17.10" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-85.55 50.98 46.89" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-32.04 42.60 6.63" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-19.76 15.03 3.56" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-57.87 30.31 41.58" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="14.35 34.38 59.89" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="6.32 37.41 79.42" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-38.80 39.82 100.10" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-3.96 38.87 88.04" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="46.44 37.62 -130.29" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-7.39 39.76 -108.89" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-23.50 40.62 -58.80" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="83.66 49.59 -71.71" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="60.19 47.72 -74.46" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="34.92 56.55 -100.13" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="8.66 63.14 -47.23" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-11.72 63.40 -49.73" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-11.24 63.44 -9.70" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="5.06 63.94 -112.75" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="51.85 59.17 -120.88" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-11.42 63.54 13.18" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="10.37 63.62 14.09" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="250.0" lod_group="lowPineTree_a" model="stklib_PineTree_a_main.b3d" xyz="10.00 0.00 -8.48" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+  </track>
+  <object type="animation" xyz="-1.23 90.44 118.16" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-65.60 84.46 116.84" hpr="0.0 -30.8 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-27.98 90.44 117.82" hpr="-0.0 -180.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-89.43 84.52 103.79" hpr="0.0 133.6 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-101.74 67.04 67.34" hpr="0.0 -75.3 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-110.40 66.96 41.72" hpr="0.0 111.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="111.62 72.73 -69.36" hpr="0.0 -72.4 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="100.59 72.58 -94.04" hpr="0.0 110.8 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="90.17 83.47 -130.62" hpr="0.0 -33.3 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="67.82 83.47 -145.89" hpr="0.0 145.2 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="29.86 89.33 -149.83" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="2.98 89.31 -147.70" hpr="-0.0 -180.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_aztekTorch_a_main.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-40.82 62.30 95.27" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_bambooTorch_a_main.b3d">
+  </object>
+  <object type="animation" xyz="-39.14 58.22 72.66" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_bambooTorch_a_main.b3d">
+  </object>
+  <object type="animation" xyz="53.99 52.89 -92.47" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_bambooTorch_a_main.b3d">
+  </object>
+  <object type="animation" xyz="74.82 55.42 -104.68" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_bambooTorch_a_main.b3d">
+  </object>
+  <object type="animation" xyz="13.73 34.94 289.66" hpr="0.0 -0.0 0.0" scale="5.39 5.39 5.39" interaction="ghost" model="stklib_jungleTree_a.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="260.95 33.67 6.67" hpr="0.0 -0.0 0.0" scale="5.39 5.39 5.39" interaction="ghost" model="stklib_jungleTree_a.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-160.44 38.88 -255.73" hpr="0.0 -0.0 0.0" scale="5.39 5.39 5.39" interaction="ghost" model="stklib_jungleTree_a.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-312.17 59.79 115.24" hpr="0.0 -0.0 0.0" scale="5.39 5.39 5.39" interaction="ghost" model="stklib_jungleTree_a.b3d" tangents="true">
+  </object>
+  <object type="animation" xyz="-8.94 63.66 13.27" hpr="-0.0 180.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_woodPostLamp_a_main.b3d">
+  </object>
+  <object type="animation" xyz="7.82 63.66 14.12" hpr="0.0 -2.4 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_woodPostLamp_a_main.b3d">
+  </object>
+  <sun  fog="true" fog-color="127 127 127" fog-density="1" fog-start="1.00" fog-end="410.00" xyz="69.07 142.79 274.61" sun-specular="127 127 127" sun-diffuse="127 127 127" ambient="127 127 127"/>
+  <sky-color rgb="77 104 255"/>
+  <weather type="rain" />
+  <sky-box texture="top.png top.png east.png west.png south.png north.png"/>
+  <camera far="1000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0" other-ids="1 2 3" />
+    <check-line kind="activate" other-ids="4 5 6" p1="-19.40 63.97" p2="-8.49 87.26"
+                min-height="60.78" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-19.40 63.97" p2="-8.49 87.26"
+                min-height="62.78" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-19.40 63.97" p2="-8.49 87.26"
+                min-height="64.78" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-58.65 60.69" p2="-81.61 72.17"
+                min-height="50.43" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-58.65 60.69" p2="-81.61 72.17"
+                min-height="52.43" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-58.65 60.69" p2="-81.61 72.17"
+                min-height="54.43" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="9.07 -132.09" p2="44.40 -103.93"
+                min-height="31.85" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="9.07 -132.09" p2="44.40 -103.93"
+                min-height="33.85" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="9.07 -132.09" p2="44.40 -103.93"
+                min-height="35.85" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="52.77 -76.48" p2="87.05 -45.91"
+                min-height="25.00" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="52.77 -76.48" p2="87.05 -45.91"
+                min-height="27.00" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="52.77 -76.48" p2="87.05 -45.91"
+                min-height="29.00" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-90.83 32.17" p2="-49.06 49.76"
+                min-height="27.60" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-90.83 32.17" p2="-49.06 49.76"
+                min-height="29.60" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-90.83 32.17" p2="-49.06 49.76"
+                min-height="31.60" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="-17.85 26.82" p2="23.38 47.07"
+                min-height="28.69" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="-17.85 26.82" p2="23.38 47.07"
+                min-height="30.69" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="-17.85 26.82" p2="23.38 47.07"
+                min-height="32.69" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="48.98 -134.88" p2="48.15 -89.98"
+                min-height="50.63" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="48.98 -134.88" p2="48.15 -89.98"
+                min-height="52.63" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="48.98 -134.88" p2="48.15 -89.98"
+                min-height="54.63" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="0" p1="-23.79 -60.03" p2="22.11 -56.90"
+                min-height="62.00" same-group="22 23 24"/>
+    <check-line kind="activate" other-ids="0" p1="-23.79 -60.03" p2="22.11 -56.90"
+                min-height="64.00" same-group="22 23 24"/>
+    <check-line kind="activate" other-ids="0" p1="-23.79 -60.03" p2="22.11 -56.90"
+                min-height="66.00" same-group="22 23 24"/>
+  </checks>
+  <particle-emitter kind="Fire.xml" xyz="-1.23 90.86 118.16" h="0.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-65.60 84.88 116.84" h="30.76">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-27.98 90.86 117.82" h="180.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-89.43 84.94 103.79" h="-133.56">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-101.74 67.46 67.34" h="75.27">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-110.40 67.38 41.72" h="-111.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="111.62 73.15 -69.36" h="72.43">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="100.59 72.99 -94.04" h="-110.84">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="90.17 83.89 -130.62" h="33.35">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="67.82 83.88 -145.89" h="-145.17">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="29.86 89.75 -149.83" h="0.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="2.98 89.73 -147.70" h="180.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-40.82 68.48 95.27" h="180.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="-39.14 64.41 72.66" h="0.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="53.99 59.08 -92.47" h="0.00">
+  </particle-emitter>
+  <particle-emitter kind="Fire.xml" xyz="74.82 61.61 -104.68" h="0.00">
+  </particle-emitter>
+  <item x="-14.17" y="62.92" z="66.86" />
+  <item x="-12.08" y="63.25" z="69.91" />
+  <item x="-10.21" y="63.60" z="72.83" />
+  <item x="-8.73" y="63.93" z="75.61" />
+  <item x="-7.29" y="64.28" z="78.24" />
+  <item x="-79.85" y="52.45" z="61.25" />
+  <banana x="-76.47" y="51.99" z="60.08" />
+  <item x="-73.78" y="51.47" z="58.49" />
+  <banana x="-70.82" y="50.89" z="56.70" />
+  <item x="-68.20" y="50.44" z="55.53" />
+  <item x="-60.97" y="43.45" z="9.76" />
+  <item x="-50.24" y="43.02" z="18.60" />
+  <item x="-18.68" y="40.65" z="-64.08" />
+  <item x="-1.94" y="40.65" z="-64.08" />
+  <banana x="-10.16" y="22.49" z="-6.75" />
+  <banana x="-12.16" y="22.75" z="-5.58" />
+  <banana x="-10.23" y="22.13" z="-27.09" />
+  <banana x="-25.00" y="23.93" z="-16.96" />
+  <item x="36.07" y="39.10" z="-31.88" />
+  <item x="34.73" y="39.29" z="-34.99" />
+  <item x="32.72" y="39.40" z="-38.15" />
+  <item x="30.61" y="39.52" z="-41.26" />
+  <item x="28.41" y="39.63" z="-44.28" />
+  <item x="79.13" y="51.37" z="-86.40" />
+  <big-nitro x="76.60" y="51.17" z="-86.40" />
+  <item x="73.79" y="50.94" z="-86.34" />
+  <big-nitro x="70.63" y="50.76" z="-86.51" />
+  <item x="67.75" y="50.57" z="-86.51" />
+  <big-nitro x="64.65" y="50.41" z="-86.57" />
+  <item x="5.94" y="63.20" z="-62.23" />
+  <banana x="5.86" y="63.19" z="-64.66" />
+  <item x="-7.55" y="63.38" z="-61.99" />
+  <banana x="-7.71" y="63.38" z="-64.90" />
+  <item x="-10.70" y="37.29" z="88.09" />
+  <item x="-8.01" y="37.14" z="85.95" />
+  <item x="-5.05" y="36.83" z="83.75" />
+  <item x="-2.22" y="36.55" z="81.13" />
+  <item x="0.40" y="36.24" z="78.02" />
+  <item x="2.82" y="35.80" z="74.92" />
+  <default-start karts-per-row     ="3"
+                 forwards-distance ="1.50"
+                 sidewards-distance="1.80"
+                 upwards-distance  ="1.10"/>
+</scene>

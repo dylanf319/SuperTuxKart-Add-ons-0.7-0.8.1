@@ -1,0 +1,215 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<scene>
+  <track model="imminent-cold-effects_track.b3d" x="0" y="0" z="0">
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-145.77 -0.23 -118.50" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-213.70 24.93 -56.66" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-197.29 24.93 -56.44" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-178.36 24.93 -56.20" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-187.47 24.93 -85.33" hpr="-0.0 17.9 -0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-206.79 24.93 -85.98" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-254.98 26.01 -67.07" hpr="-0.0 17.9 -0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-230.11 23.17 -99.34" hpr="-0.0 17.9 -0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-273.23 25.84 -84.79" hpr="-0.0 17.9 -0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-114.79 -0.15 -152.66" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-95.88 -0.15 -144.72" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-128.25 -0.15 -163.89" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-117.53 -0.31 16.62" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-115.31 -0.31 -1.57" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-169.45 4.65 13.30" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-341.71 0.18 161.04" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-265.66 0.18 194.91" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-248.73 3.01 205.14" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-163.80 -0.46 190.18" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="117.69 6.41 100.54" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="144.85 3.36 96.55" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="120.30 5.44 -39.84" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="175.95 -0.36 -87.23" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="130.26 -1.17 -137.39" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="94.79 -1.31 -144.74" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-3.74 10.98 -116.75" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-19.34 12.44 -60.46" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-64.18 17.09 -82.80" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-57.31 17.57 -55.40" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="-20.56 11.79 -101.19" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="lowPineTree_a" xyz="59.81 -1.66 -99.87" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="210.0" lod_group="lowPineTree_a" model="stklib_lowPineTree_a_main.b3d" xyz="10.00 0.00 0.00" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="stklib_snowRocks_a_main.b3d" xyz="119.68 -0.58 -168.05" hpr="-0.0 50.6 -0.0" scale="3.00 4.50 3.00"/>
+    <static-object model="stklib_snowRocks_a_main.b3d" xyz="-79.15 1.22 -153.39" hpr="0.0 -0.0 0.0" scale="3.00 4.50 3.00"/>
+    <static-object model="stklib_snowRocks_a_main.b3d" xyz="55.88 12.32 70.92" hpr="0.0 -0.0 0.0" scale="3.00 4.50 3.00"/>
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+    <animated-texture name="smoke.png" dy="0.500" />
+  </track>
+  <object type="animation" xyz="91.37 -4.00 -125.08" hpr="0.0 -0.0 0.0" scale="1.20 1.00 1.20" interaction="reset" shape="box" model="BlockZipper.b3d" reset="y">
+    <curve channel="LocY" interpolation="bezier" extend="cyclic">
+      <p c="1.000 -4.000" h1="-45.459 -4.000" h2="47.459 -4.000"/>
+      <p c="120.000 -4.000" h1="80.959 -4.000" h2="127.808 -4.000"/>
+      <p c="140.000 2.000" h1="132.192 2.000" h2="179.041 2.000"/>
+      <p c="260.000 2.000" h1="220.959 2.000" h2="267.808 2.000"/>
+      <p c="280.000 2.000" h1="272.192 2.000" h2="287.808 2.000"/>
+      <p c="300.000 2.000" h1="292.192 2.000" h2="307.808 2.000"/>
+      <p c="320.000 -4.000" h1="312.192 -4.000" h2="327.808 -4.000"/>
+    </curve>
+    <curve channel="RotY" interpolation="bezier" extend="cyclic">
+      <p c="1.000 -0.000" h1="-100.117 -0.000" h2="102.117 -0.000"/>
+      <p c="260.000 -0.000" h1="220.959 -0.000" h2="267.808 -0.000"/>
+      <p c="280.000 -360.000" h1="272.192 -360.000" h2="287.808 -360.000"/>
+      <p c="300.000 -0.000" h1="292.192 -0.000" h2="307.808 -0.000"/>
+      <p c="320.000 -0.000" h1="312.192 -0.000" h2="327.808 -0.000"/>
+    </curve>
+  </object>
+  <object type="movable" xyz="-142.95 -4.27 64.95" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="box" mass="350.0" model="CutBlockCube.b3d"/>
+  <object type="movable" xyz="-139.72 -4.27 64.95" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="box" mass="350.0" model="CutBlockCube.b3d"/>
+  <object type="movable" xyz="-136.43 -4.27 64.95" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="box" mass="350.0" model="CutBlockCube.b3d"/>
+  <object type="movable" xyz="-132.95 -4.27 64.95" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="box" mass="350.0" model="CutBlockCube.b3d"/>
+  <object type="movable" xyz="-129.57 -4.27 64.95" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="box" mass="350.0" model="CutBlockCube.b3d"/>
+  <object type="animation" xyz="-174.90 3.24 -19.37" hpr="-0.0 -91.5 -56.0" scale="0.70 0.70 0.70" interaction="ghost" model="ResetR.b3d">
+  </object>
+  <object type="animation" xyz="-194.21 13.00 -17.53" hpr="0.0 -0.0 0.0" scale="1.20 1.00 1.20" interaction="reset" shape="box" model="StopCut.b3d" reset="y">
+    <curve channel="LocY" interpolation="bezier" extend="cyclic">
+      <p c="1.000 13.000" h1="-76.692 13.000" h2="78.692 13.000"/>
+      <p c="200.000 13.000" h1="160.959 13.000" h2="207.808 13.000"/>
+      <p c="220.000 63.000" h1="212.192 63.000" h2="259.041 63.000"/>
+      <p c="340.000 63.000" h1="300.959 63.000" h2="347.808 63.000"/>
+      <p c="360.000 13.000" h1="352.192 13.000" h2="367.808 13.000"/>
+    </curve>
+  </object>
+  <object type="animation" xyz="-176.83 -6.27 54.82" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost" model="TeleportSpot.b3d">
+  </object>
+  <sun  fog="true" fog-color="172 189 212" fog-start="5.00" fog-end="200.00" xyz="0.00 175.00 0.00" sun-specular="54 95 133" sun-diffuse="42 106 121" ambient="120 120 120"/>
+  <sky-color rgb="65 118 255"/>
+  <weather particles="snow.xml" />
+
+  <sky-dome texture="lighthouse_sky.png"
+            horizontal="12" vertical="12" 
+            texture-percent="0.5" sphere-percent="1.3"
+            speed-x="0.0" speed-y="0.0" />
+  <camera far="1000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0 1" other-ids="2 3 4" />
+    <check-line kind="lap" other-ids="2 3 4" p1="-176.36 -4.59" p2="-176.36 -28.99"
+                min-height="11.31" same-group="0 1"/>
+    <check-line kind="activate" other-ids="5 6 7" p1="-165.44 16.40" p2="-106.19 16.40"
+                min-height="-4.75" same-group="2 3 4"/>
+    <check-line kind="activate" other-ids="5 6 7" p1="-148.52 16.40" p2="-124.11 16.40"
+                min-height="0.15" same-group="2 3 4"/>
+    <check-line kind="activate" other-ids="5 6 7" p1="-148.52 16.40" p2="-124.11 16.40"
+                min-height="5.05" same-group="2 3 4"/>
+    <check-line kind="activate" other-ids="8 9 10" p1="-83.97 119.36" p2="-83.97 66.41"
+                min-height="-4.11" same-group="5 6 7"/>
+    <check-line kind="activate" other-ids="8 9 10" p1="-83.97 108.53" p2="-83.97 75.75"
+                min-height="0.79" same-group="5 6 7"/>
+    <check-line kind="activate" other-ids="8 9 10" p1="-83.97 108.53" p2="-83.97 75.75"
+                min-height="5.69" same-group="5 6 7"/>
+    <check-line kind="activate" other-ids="11 12 13" p1="169.70 -6.63" p2="136.92 -6.63"
+                min-height="7.64" same-group="8 9 10"/>
+    <check-line kind="activate" other-ids="11 12 13" p1="169.70 -6.63" p2="136.92 -6.63"
+                min-height="12.54" same-group="8 9 10"/>
+    <check-line kind="activate" other-ids="11 12 13" p1="169.70 -6.63" p2="136.92 -6.63"
+                min-height="17.44" same-group="8 9 10"/>
+    <check-line kind="activate" other-ids="14 15 16 17 18 19" p1="-165.52 -88.71" p2="-165.52 -44.74"
+                min-height="21.64" same-group="11 12 13"/>
+    <check-line kind="activate" other-ids="14 15 16 17 18 19" p1="-165.52 -88.71" p2="-165.52 -44.74"
+                min-height="26.54" same-group="11 12 13"/>
+    <check-line kind="activate" other-ids="14 15 16 17 18 19" p1="-165.52 -88.71" p2="-165.52 -44.74"
+                min-height="31.44" same-group="11 12 13"/>
+    <check-line kind="activate" other-ids="0 1" p1="-272.92 -84.96" p2="-231.19 -98.85"
+                min-height="20.17" same-group="14 15 16 17 18 19"/>
+    <check-line kind="activate" other-ids="0 1" p1="-272.92 -84.96" p2="-231.19 -98.85"
+                min-height="25.07" same-group="14 15 16 17 18 19"/>
+    <check-line kind="activate" other-ids="0 1" p1="-272.92 -84.96" p2="-231.19 -98.85"
+                min-height="29.97" same-group="14 15 16 17 18 19"/>
+    <check-line kind="activate" other-ids="0 1" p1="-222.52 -2.21" p2="-212.89 -33.34"
+                min-height="12.59" same-group="14 15 16 17 18 19"/>
+    <check-line kind="activate" other-ids="0 1" p1="-222.52 -2.21" p2="-212.89 -33.34"
+                min-height="17.49" same-group="14 15 16 17 18 19"/>
+    <check-line kind="activate" other-ids="0 1" p1="-222.52 -2.21" p2="-212.89 -33.34"
+                min-height="22.39" same-group="14 15 16 17 18 19"/>
+  </checks>
+  <particle-emitter kind="smoke_1.xml" xyz="-201.39 31.86 -230.88" h="-53.00">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="-110.82 31.86 -230.88" h="-53.00">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="-13.16 31.86 -230.88" h="-53.00">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="-86.31 19.08 158.61" h="36.05">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="60.70 19.57 162.38" h="-53.00">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="131.43 19.57 162.38" h="-53.00">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="-88.38 19.08 34.95" h="86.93">
+  </particle-emitter>
+  <particle-emitter kind="smoke_1.xml" xyz="-330.24 19.08 34.14" h="-142.71">
+  </particle-emitter>
+  <object type="action-trigger" action="cutFailed" distance="20.0" xyz="-134.91 -30.00 75.58" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+  <small-nitro x="-133.09" y="0.41" z="-81.39" />
+  <small-nitro x="-128.89" y="0.41" z="-81.39" />
+  <small-nitro x="-124.69" y="0.41" z="-81.39" />
+  <item x="-142.61" y="-2.47" z="14.28" />
+  <item x="-138.41" y="-2.47" z="14.28" />
+  <item x="-134.21" y="-2.47" z="14.28" />
+  <item x="-130.01" y="-2.47" z="14.28" />
+  <big-nitro x="-159.39" y="-5.78" z="52.89" />
+  <small-nitro x="-159.39" y="-5.78" z="57.89" />
+  <small-nitro x="-159.39" y="-5.78" z="62.89" />
+  <banana x="-130.54" y="1.18" z="54.07" />
+  <banana x="-119.91" y="-1.84" z="-114.35" />
+  <banana x="-117.11" y="1.18" z="95.64" />
+  <banana x="-89.58" y="1.40" z="87.28" />
+  <item x="-161.07" y="-8.98" z="86.82" />
+  <item x="-158.96" y="-8.98" z="91.47" />
+  <item x="-156.74" y="-8.98" z="96.33" />
+  <small-nitro x="-51.64" y="-1.37" z="85.91" />
+  <small-nitro x="-51.64" y="-1.37" z="91.06" />
+  <small-nitro x="-51.64" y="-1.37" z="96.00" />
+  <banana x="-8.43" y="13.42" z="36.97" />
+  <item x="22.12" y="9.32" z="-19.94" />
+  <item x="26.68" y="9.32" z="-29.44" />
+  <item x="31.88" y="9.32" z="-24.88" />
+  <item x="39.10" y="9.32" z="-28.43" />
+  <item x="43.54" y="9.32" z="-20.70" />
+  <item x="48.99" y="9.32" z="-27.79" />
+  <item x="35.55" y="9.32" z="-34.13" />
+  <banana x="87.96" y="9.22" z="0.85" />
+  <small-nitro x="91.09" y="9.50" z="0.66" />
+  <small-nitro x="149.76" y="8.92" z="7.16" />
+  <small-nitro x="154.26" y="8.92" z="7.16" />
+  <small-nitro x="158.76" y="8.92" z="7.16" />
+  <item x="147.82" y="0.82" z="-86.95" />
+  <item x="158.69" y="0.82" z="-87.37" />
+  <item x="153.31" y="0.82" z="-82.52" />
+  <item x="164.29" y="0.82" z="-92.97" />
+  <small-nitro x="153.10" y="0.38" z="-92.65" />
+  <small-nitro x="164.61" y="0.38" z="-83.99" />
+  <small-nitro x="147.29" y="0.38" z="-77.76" />
+  <small-nitro x="146.13" y="0.38" z="-97.20" />
+  <banana x="107.46" y="-1.56" z="-123.38" />
+  <banana x="110.54" y="-1.56" z="-119.27" />
+  <banana x="112.08" y="-1.56" z="-126.17" />
+  <item x="-84.43" y="19.02" z="-73.48" />
+  <item x="-84.43" y="19.02" z="-68.08" />
+  <item x="-84.43" y="19.02" z="-62.68" />
+  <small-nitro x="-208.60" y="23.11" z="-76.65" />
+  <small-nitro x="-208.60" y="23.11" z="-73.05" />
+  <small-nitro x="-208.60" y="23.11" z="-69.45" />
+  <item x="-258.36" y="21.15" z="-116.75" />
+  <item x="-263.31" y="21.68" z="-107.65" />
+  <item x="-262.95" y="21.69" z="-98.24" />
+  <item x="-259.17" y="22.69" z="-89.52" />
+  <item x="-251.60" y="21.81" z="-80.72" />
+  <default-start karts-per-row     ="3"
+                 forwards-distance ="1.40"
+                 sidewards-distance="1.90"
+                 upwards-distance  ="1.10"/>
+</scene>

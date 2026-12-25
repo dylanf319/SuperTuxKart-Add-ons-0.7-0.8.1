@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<track  name           = "Double 8 Track"
+        version        = "5"
+        groups         = "Add-Ons"
+        designer       = "P1ngvin"
+        music          = "OnTheRiver.music"
+        screenshot     = "double8track-sshot.png"
+        smooth-normals = "false"
+        reverse        = "Y"
+>
+</track>

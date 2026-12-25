@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev Unknown -->
+<materials>
+  <material name="redXmas_light.png" light="N" ignore="Y"/>
+  <material name="stk_pineBranch_a.png" compositing="blend" ignore="Y"/>
+  <material name="stktex_rope_a.png" ignore="Y"/>
+  <material name="stktex_treeBark_a.png" ignore="Y"/>
+  <material name="transparence2.png" compositing="test"/>
+
+</materials>

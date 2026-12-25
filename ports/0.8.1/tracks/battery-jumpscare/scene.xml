@@ -1,0 +1,312 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<scene>
+  <track model="battery-jumpscare_track.b3d" x="0" y="0" z="0">
+    <static-object model="RaceWall01.b3d" xyz="0.00 0.00 0.00" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="RaceWall02.b3d" xyz="0.00 0.00 0.00" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+  </track>
+  <object type="movable" xyz="0.00 52.80 0.00" hpr="0.0 -45.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="35.0" model="ConeSign.b3d"/>
+  <object type="movable" xyz="0.00 52.80 8.30" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="0.00 52.80 -8.30" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-10.00 52.80 17.67" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-20.00 52.80 25.84" hpr="0.0 -6.7 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-30.00 52.80 32.89" hpr="0.0 -11.4 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-10.00 52.80 1.38" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-20.00 52.80 10.22" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="-30.00 52.80 18.17" hpr="0.0 -9.7 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="10.00 52.80 -17.60" hpr="0.0 176.2 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="20.00 52.80 -25.84" hpr="0.0 172.1 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="30.00 52.80 -32.89" hpr="0.0 166.2 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="10.00 52.80 -1.31" hpr="-0.0 -180.0 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="20.00 52.80 -10.27" hpr="0.0 172.2 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <object type="movable" xyz="30.00 52.80 -18.37" hpr="-0.0 -171.7 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="25.0" model="Konosu.b3d"/>
+  <sun  xyz="40.00 200.00 72.00" sun-specular="100 100 100" sun-diffuse="120 120 120" ambient="180 180 180"/>
+  <sky-color rgb="77 104 255"/>
+  <sky-box texture="genericskybox_top.jpg genericskybox_bottom.jpg genericskybox_east.jpg genericskybox_west.jpg genericskybox_south.jpg genericskybox_north.jpg"/>
+  <camera far="1000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0" other-ids="1 2 3" />
+    <check-line kind="activate" other-ids="31 32 33" p1="-92.50 -21.65" p2="-77.50 -47.63"
+                min-height="-2.81" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="31 32 33" p1="-92.50 -21.65" p2="-77.50 -47.63"
+                min-height="1.19" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="31 32 33" p1="-92.50 -21.65" p2="-77.50 -47.63"
+                min-height="5.19" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="92.50 -21.65" p2="77.50 -47.63"
+                min-height="50.63" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="92.50 -21.65" p2="77.50 -47.63"
+                min-height="54.63" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="92.50 -21.65" p2="77.50 -47.63"
+                min-height="58.63" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="130.00 0.00" p2="150.00 0.00"
+                min-height="43.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="130.00 0.00" p2="150.00 0.00"
+                min-height="47.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="130.00 0.00" p2="150.00 0.00"
+                min-height="51.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="82.50 38.97" p2="92.50 21.65"
+                min-height="37.19" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="82.50 38.97" p2="92.50 21.65"
+                min-height="41.19" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="82.50 38.97" p2="92.50 21.65"
+                min-height="45.19" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="82.50 -38.97" p2="92.50 -21.65"
+                min-height="30.63" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="82.50 -38.97" p2="92.50 -21.65"
+                min-height="34.63" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="82.50 -38.97" p2="92.50 -21.65"
+                min-height="38.63" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="23.90" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="27.90" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="31.90" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="92.50 21.65" p2="82.50 38.97"
+                min-height="17.19" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="92.50 21.65" p2="82.50 38.97"
+                min-height="21.19" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="22 23 24" p1="92.50 21.65" p2="82.50 38.97"
+                min-height="25.19" same-group="19 20 21"/>
+    <check-line kind="activate" other-ids="25 26 27" p1="92.50 -21.65" p2="82.50 -38.97"
+                min-height="10.63" same-group="22 23 24"/>
+    <check-line kind="activate" other-ids="25 26 27" p1="92.50 -21.65" p2="82.50 -38.97"
+                min-height="14.63" same-group="22 23 24"/>
+    <check-line kind="activate" other-ids="25 26 27" p1="92.50 -21.65" p2="82.50 -38.97"
+                min-height="18.63" same-group="22 23 24"/>
+    <check-line kind="activate" other-ids="28 29 30" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="3.90" same-group="25 26 27"/>
+    <check-line kind="activate" other-ids="28 29 30" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="7.90" same-group="25 26 27"/>
+    <check-line kind="activate" other-ids="28 29 30" p1="150.00 0.00" p2="130.00 0.00"
+                min-height="11.90" same-group="25 26 27"/>
+    <check-line kind="activate" other-ids="0" p1="92.50 21.65" p2="77.50 47.63"
+                min-height="-2.81" same-group="28 29 30"/>
+    <check-line kind="activate" other-ids="0" p1="92.50 21.65" p2="77.50 47.63"
+                min-height="1.19" same-group="28 29 30"/>
+    <check-line kind="activate" other-ids="0" p1="92.50 21.65" p2="77.50 47.63"
+                min-height="5.19" same-group="28 29 30"/>
+    <check-line kind="activate" other-ids="34 35 36" p1="-130.00 0.00" p2="-150.00 0.00"
+                min-height="3.90" same-group="31 32 33"/>
+    <check-line kind="activate" other-ids="34 35 36" p1="-130.00 0.00" p2="-150.00 0.00"
+                min-height="7.90" same-group="31 32 33"/>
+    <check-line kind="activate" other-ids="34 35 36" p1="-130.00 0.00" p2="-150.00 0.00"
+                min-height="11.90" same-group="31 32 33"/>
+    <check-line kind="activate" other-ids="37 38 39" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="10.63" same-group="34 35 36"/>
+    <check-line kind="activate" other-ids="37 38 39" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="14.63" same-group="34 35 36"/>
+    <check-line kind="activate" other-ids="37 38 39" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="18.63" same-group="34 35 36"/>
+    <check-line kind="activate" other-ids="40 41 42" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="17.19" same-group="37 38 39"/>
+    <check-line kind="activate" other-ids="40 41 42" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="21.19" same-group="37 38 39"/>
+    <check-line kind="activate" other-ids="40 41 42" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="25.19" same-group="37 38 39"/>
+    <check-line kind="activate" other-ids="43 44 45" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="23.90" same-group="40 41 42"/>
+    <check-line kind="activate" other-ids="43 44 45" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="27.90" same-group="40 41 42"/>
+    <check-line kind="activate" other-ids="43 44 45" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="31.90" same-group="40 41 42"/>
+    <check-line kind="activate" other-ids="46 47 48" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="30.63" same-group="43 44 45"/>
+    <check-line kind="activate" other-ids="46 47 48" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="34.63" same-group="43 44 45"/>
+    <check-line kind="activate" other-ids="46 47 48" p1="-82.50 38.97" p2="-92.50 21.65"
+                min-height="38.63" same-group="43 44 45"/>
+    <check-line kind="activate" other-ids="49 50 51" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="37.19" same-group="46 47 48"/>
+    <check-line kind="activate" other-ids="49 50 51" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="41.19" same-group="46 47 48"/>
+    <check-line kind="activate" other-ids="49 50 51" p1="-92.50 -21.65" p2="-82.50 -38.97"
+                min-height="45.19" same-group="46 47 48"/>
+    <check-line kind="activate" other-ids="52 53 54" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="43.90" same-group="49 50 51"/>
+    <check-line kind="activate" other-ids="52 53 54" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="47.90" same-group="49 50 51"/>
+    <check-line kind="activate" other-ids="52 53 54" p1="-150.00 0.00" p2="-130.00 0.00"
+                min-height="51.90" same-group="49 50 51"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-92.50 21.65" p2="-77.50 47.63"
+                min-height="50.63" same-group="52 53 54"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-92.50 21.65" p2="-77.50 47.63"
+                min-height="54.63" same-group="52 53 54"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-92.50 21.65" p2="-77.50 47.63"
+                min-height="58.63" same-group="52 53 54"/>
+  </checks>
+  <banana x="-40.73" y="-2.80" z="-25.23" />
+  <banana x="-36.92" y="-2.80" z="-32.27" />
+  <banana x="-40.73" y="52.80" z="25.23" />
+  <banana x="-36.92" y="52.80" z="32.27" />
+  <banana x="40.73" y="-2.80" z="25.23" />
+  <banana x="36.92" y="-2.80" z="32.27" />
+  <banana x="40.73" y="52.80" z="-25.23" />
+  <banana x="36.92" y="52.80" z="-32.27" />
+  <small-nitro x="-30.00" y="52.80" z="32.89" />
+  <small-nitro x="-30.00" y="52.80" z="18.17" />
+  <small-nitro x="-20.00" y="52.80" z="25.84" />
+  <small-nitro x="-20.00" y="52.80" z="10.22" />
+  <small-nitro x="-10.00" y="52.80" z="17.67" />
+  <small-nitro x="-10.00" y="52.80" z="1.38" />
+  <small-nitro x="0.00" y="52.80" z="8.30" />
+  <small-nitro x="0.00" y="52.80" z="-8.30" />
+  <small-nitro x="10.00" y="52.80" z="-1.31" />
+  <small-nitro x="10.00" y="52.80" z="-17.60" />
+  <small-nitro x="20.00" y="52.80" z="-10.27" />
+  <small-nitro x="20.00" y="52.80" z="-25.84" />
+  <small-nitro x="30.00" y="52.80" z="-18.37" />
+  <small-nitro x="30.00" y="52.80" z="-32.89" />
+  <big-nitro x="0.00" y="39.51" z="0.00" drop="false" />
+  <small-nitro x="14.00" y="38.00" z="-14.00" drop="false" />
+  <small-nitro x="-14.00" y="38.00" z="14.00" drop="false" />
+  <big-nitro x="0.00" y="18.00" z="-75.00" />
+  <big-nitro x="0.00" y="18.00" z="75.00" />
+  <big-nitro x="185.00" y="22.20" z="0.00" />
+  <big-nitro x="-185.00" y="22.20" z="0.00" />
+  <item x="160.00" y="22.20" z="0.00" />
+  <item x="-160.00" y="22.20" z="0.00" />
+  <item x="20.00" y="23.00" z="-54.00" />
+  <item x="-20.00" y="23.00" z="54.00" />
+  <banana x="-20.00" y="7.30" z="-54.00" />
+  <banana x="20.00" y="7.30" z="54.00" />
+  <small-nitro x="-15.00" y="15.40" z="28.00" />
+  <small-nitro x="15.00" y="15.40" z="-28.00" />
+  <small-nitro x="-47.00" y="29.50" z="70.00" />
+  <small-nitro x="47.00" y="29.50" z="-70.00" />
+  <item x="58.00" y="16.90" z="77.00" />
+  <item x="-58.00" y="16.90" z="-77.00" />
+  <small-nitro x="86.00" y="13.60" z="60.00" />
+  <small-nitro x="-86.00" y="13.60" z="-60.00" />
+  <banana x="110.00" y="22.00" z="79.00" />
+  <banana x="-110.00" y="22.00" z="-79.00" />
+  <item x="149.00" y="22.30" z="70.00" />
+  <item x="-149.00" y="22.30" z="-70.00" />
+  <small-nitro x="161.00" y="22.00" z="22.00" />
+  <small-nitro x="-161.00" y="22.00" z="-22.00" />
+  <banana x="162.00" y="22.20" z="4.00" />
+  <banana x="162.00" y="22.20" z="-4.00" />
+  <banana x="-162.00" y="22.20" z="-4.00" />
+  <banana x="-162.00" y="22.20" z="4.00" />
+  <banana x="-50.00" y="45.80" z="47.50" />
+  <banana x="50.00" y="45.80" z="-47.50" />
+  <item x="-96.00" y="26.30" z="66.00" />
+  <item x="96.00" y="-26.30" z="66.00" />
+  <item x="-162.00" y="22.30" z="54.00" />
+  <item x="162.00" y="22.30" z="-54.00" />
+  <item x="-2.00" y="3.60" z="23.00" />
+  <item x="2.00" y="3.60" z="-23.00" />
+  <banana x="-24.00" y="10.40" z="3.00" />
+  <banana x="24.00" y="10.40" z="-3.00" />
+  <item x="-46.00" y="13.60" z="-8.00" />
+  <item x="46.00" y="13.60" z="8.00" />
+  <small-nitro x="-41.00" y="37.40" z="12.00" />
+  <small-nitro x="41.00" y="37.40" z="-12.00" />
+  <item x="-26.00" y="28.70" z="15.20" />
+  <item x="26.00" y="28.70" z="-15.20" />
+  <banana x="158.00" y="22.20" z="4.00" />
+  <banana x="158.00" y="22.20" z="-4.00" />
+  <banana x="164.00" y="22.20" z="0.00" />
+  <banana x="-164.00" y="22.20" z="0.00" />
+  <banana x="-158.00" y="22.20" z="-4.00" />
+  <banana x="-158.00" y="22.20" z="4.00" />
+  <banana x="-109.00" y="26.00" z="6.00" />
+  <banana x="-109.00" y="24.00" z="-6.00" />
+  <banana x="-113.00" y="25.00" z="0.00" />
+  <item x="-109.00" y="21.80" z="-20.00" />
+  <item x="-109.00" y="21.80" z="20.00" />
+  <big-nitro x="-129.00" y="25.00" z="0.00" />
+  <item x="-119.00" y="25.00" z="0.00" />
+  <item x="-88.70" y="-1.58" z="-40.80" />
+  <item x="-137.70" y="2.95" z="-24.35" />
+  <item x="-134.99" y="7.37" z="27.61" />
+  <banana x="-93.71" y="10.92" z="39.20" />
+  <item x="-72.48" y="17.07" z="-24.59" />
+  <item x="-123.13" y="21.49" z="-36.54" />
+  <banana x="-139.74" y="26.78" z="21.33" />
+  <item x="-80.63" y="32.05" z="32.68" />
+  <item x="-64.42" y="34.67" z="4.06" />
+  <item x="-93.47" y="39.06" z="-39.12" />
+  <banana x="-134.82" y="42.61" z="-27.79" />
+  <item x="-130.01" y="47.89" z="32.21" />
+  <item x="-88.93" y="51.55" z="40.80" />
+  <item x="88.93" y="51.55" z="-40.80" />
+  <item x="120.26" y="48.75" z="-37.82" />
+  <item x="145.66" y="45.27" z="-3.26" />
+  <banana x="104.60" y="39.97" z="40.79" />
+  <banana x="64.85" y="35.59" z="7.17" />
+  <item x="112.69" y="29.37" z="-40.06" />
+  <item x="144.20" y="24.08" z="11.27" />
+  <banana x="112.45" y="20.61" z="40.10" />
+  <item x="72.48" y="17.07" z="24.59" />
+  <item x="74.81" y="12.65" z="-27.39" />
+  <item x="134.99" y="7.37" z="-27.61" />
+  <item x="137.70" y="2.95" z="24.35" />
+  <item x="88.70" y="-1.58" z="40.80" />
+  <small-nitro x="-60.00" y="7.00" z="-57.00" />
+  <small-nitro x="60.00" y="7.00" z="57.00" />
+  <small-nitro x="-38.00" y="4.00" z="-14.00" />
+  <small-nitro x="-38.00" y="4.00" z="-14.00" />
+  <small-nitro x="38.00" y="4.00" z="14.00" />
+  <small-nitro x="38.00" y="4.00" z="14.00" />
+  <small-nitro x="-14.00" y="1.00" z="-34.00" />
+  <small-nitro x="-14.00" y="1.00" z="-34.00" />
+  <small-nitro x="14.00" y="1.00" z="34.00" />
+  <small-nitro x="14.00" y="1.00" z="34.00" />
+  <small-nitro x="-88.70" y="-1.58" z="-40.80" />
+  <big-nitro x="-68.00" y="51.50" z="45.00" />
+  <small-nitro x="-137.70" y="2.95" z="-24.35" />
+  <big-nitro x="68.00" y="51.50" z="-45.00" />
+  <small-nitro x="-134.99" y="7.37" z="27.61" />
+  <small-nitro x="-72.48" y="17.07" z="-24.59" />
+  <small-nitro x="-123.13" y="21.49" z="-36.54" />
+  <small-nitro x="-80.63" y="32.05" z="32.68" />
+  <small-nitro x="-64.42" y="34.67" z="4.06" />
+  <small-nitro x="-93.47" y="39.06" z="-39.12" />
+  <small-nitro x="-130.01" y="47.89" z="32.21" />
+  <small-nitro x="-88.93" y="51.55" z="40.80" />
+  <small-nitro x="88.93" y="51.55" z="-40.80" />
+  <small-nitro x="120.26" y="48.75" z="-37.82" />
+  <small-nitro x="145.66" y="45.27" z="-3.26" />
+  <small-nitro x="112.69" y="29.37" z="-40.06" />
+  <small-nitro x="144.20" y="24.08" z="11.27" />
+  <small-nitro x="72.48" y="17.07" z="24.59" />
+  <small-nitro x="74.81" y="12.65" z="-27.39" />
+  <small-nitro x="134.99" y="-27.61" z="7.37" />
+  <small-nitro x="137.70" y="2.95" z="24.35" />
+  <small-nitro x="88.70" y="-1.58" z="40.80" />
+  <banana x="109.00" y="26.00" z="-6.00" h="-180.00" />
+  <banana x="109.00" y="24.00" z="6.00" h="-180.00" />
+  <banana x="113.00" y="25.00" z="0.00" h="-180.00" />
+  <item x="109.00" y="21.80" z="20.00" h="-180.00" />
+  <item x="109.00" y="28.20" z="-20.00" h="-180.00" />
+  <big-nitro x="129.00" y="25.00" z="0.00" h="-180.00" />
+  <item x="119.00" y="25.00" z="0.00" h="-180.00" />
+  <item x="-35.01" y="-2.80" z="-35.78" />
+  <item x="-38.82" y="-2.80" z="-28.75" />
+  <item x="-35.01" y="52.80" z="35.78" />
+  <item x="-38.82" y="52.80" z="28.75" />
+  <item x="35.01" y="-2.80" z="35.78" />
+  <item x="38.82" y="-2.80" z="28.75" />
+  <item x="35.01" y="52.80" z="-35.78" />
+  <item x="38.82" y="52.80" z="-28.75" />
+  <default-start karts-per-row     ="3"
+                 forwards-distance ="1.50"
+                 sidewards-distance="1.80"
+                 upwards-distance  ="1.10"/>
+</scene>

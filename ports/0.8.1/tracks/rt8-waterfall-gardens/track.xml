@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<track  name           = "RT8 Waterfall Gardens"
+        version        = "5"
+        groups         = "Add-Ons"
+        designer       = "skindoormimiz"
+        music          = "rt8.music"
+        screenshot     = "screenshot.png"
+        smooth-normals = "false"
+        reverse        = "Y"
+>
+</track>

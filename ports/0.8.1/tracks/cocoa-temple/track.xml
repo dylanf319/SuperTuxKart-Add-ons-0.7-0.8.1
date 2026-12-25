@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<track  name           = "Cocoa Temple"
+        version        = "5"
+        groups         = "Add-Ons"
+        designer       = "Jean-Manuel Cl&#233;men&#231;on"
+        music          = "amazon_jungle.music"
+        screenshot     = "test_track_postcard.png"
+        smooth-normals = "true"
+        reverse        = "N"
+>
+</track>

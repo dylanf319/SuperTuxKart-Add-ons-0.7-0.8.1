@@ -1,0 +1,13 @@
+Released under CC-BY 4.0
+
+mort.ogg under GPL
+
+V2:
+- Higher checklines
+- Added diffuse and ambient sun + lightshaft
+- Corrected some textures
+- Added icebergs
+- Added egghunt
+- Changed screenshot
+
+- Port for 0.8.1 made by dylanf319

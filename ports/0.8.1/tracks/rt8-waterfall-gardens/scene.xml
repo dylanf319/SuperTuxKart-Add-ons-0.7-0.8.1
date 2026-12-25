@@ -1,0 +1,365 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev 14445 -->
+<scene>
+  <track model="rt8-waterfall-gardens_track.b3d" x="0" y="0" z="0">
+    <static-object model="hilltop.b3d" xyz="91.69 25.06 -69.68" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="120.0" lod_group="aztekHouse_a" model="stklib_aztecHouse_a_main.b3d" xyz="-36.25 0.00 -120.63" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="120.0" lod_group="aztecHouse_b" model="stklib_aztecHouse_b_main.b3d" xyz="-35.54 0.00 -111.81" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_instance="true" lod_group="aztecHut_a" xyz="-6.46 26.69 -36.45" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="120.0" lod_group="aztecHut_a" model="stklib_aztecHut_a_main.b3d" xyz="-36.48 0.00 -104.41" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-263.25 25.07 133.18" hpr="0.0 150.0 0.0" scale="16.08 7.66 16.08"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-189.02 25.07 202.94" hpr="0.0 135.5 0.0" scale="18.60 7.15 19.90"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-115.58 25.10 234.85" hpr="-0.0 -176.6 0.0" scale="7.77 8.11 8.31"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="118.34 26.18 243.86" hpr="11.7 -176.7 -0.7" scale="25.30 12.84 27.07"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="188.92 14.02 208.58" hpr="-0.0 -176.6 0.0" scale="25.30 12.84 27.07"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="242.21 19.24 128.68" hpr="-0.4 -127.2 5.4" scale="25.30 12.84 27.07"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="272.55 11.65 10.43" hpr="0.0 -107.3 -0.0" scale="25.30 12.84 27.07"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="285.08 14.37 -112.47" hpr="-0.0 -80.6 0.0" scale="16.32 8.28 17.46"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="258.65 14.37 -191.84" hpr="-0.0 -48.8 0.0" scale="15.23 7.73 16.30"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="213.10 14.37 -248.19" hpr="-0.0 -48.8 0.0" scale="15.23 7.73 16.30"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="107.34 13.33 -224.26" hpr="-0.0 -133.8 -0.0" scale="15.23 7.73 22.19"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="166.96 14.37 -282.74" hpr="-0.0 -80.6 0.0" scale="16.32 8.28 17.46"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-238.19 18.96 -13.17" hpr="87.8 84.4 70.2" scale="4.05 2.06 4.33"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-247.28 22.91 -23.48" hpr="-10.6 122.1 -26.6" scale="3.78 1.92 4.04"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-255.22 27.03 -39.08" hpr="-10.6 122.1 -26.6" scale="3.78 1.92 4.04"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-257.66 29.90 -59.49" hpr="87.8 84.4 70.2" scale="4.05 2.06 4.33"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-249.23 29.54 -88.97" hpr="12.2 62.6 -6.7" scale="6.28 3.19 6.72"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-236.12 30.18 -116.33" hpr="8.6 43.5 -16.8" scale="6.28 3.19 6.72"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-220.43 25.61 -133.73" hpr="5.6 -6.2 -18.2" scale="6.28 3.19 6.72"/>
+    <static-object model="stklib_cliffGrassEarth_a.b3d" xyz="-201.51 23.34 -139.13" hpr="17.3 -6.3 -17.6" scale="6.28 3.19 6.72"/>
+    <static-object lod_distance="250.0" lod_group="cocoaTree_a" model="stklib_cocoaTree_a_main.b3d" xyz="-36.94 0.00 -134.72" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="250.0" lod_group="jungleTree_a" model="stklib_jungleTree_a.b3d" xyz="-34.56 0.00 -92.02" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+    <static-object lod_distance="250.0" lod_group="PalmTrunk" model="PalmTrunk.b3d" xyz="-35.19 0.00 -68.02" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00"/>
+  </track>
+  <object type="movable" xyz="-76.27 9.91 31.93" hpr="-0.0 115.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-77.79 10.28 34.85" hpr="-0.0 115.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-79.29 9.91 32.41" hpr="-0.0 115.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-80.87 9.91 35.53" hpr="-0.0 115.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-81.40 9.91 30.17" hpr="-0.0 115.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-83.27 10.26 33.40" hpr="0.0 101.6 0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-78.40 9.91 58.84" hpr="0.0 -59.6 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-79.60 9.91 63.35" hpr="0.0 -45.5 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-81.02 9.91 60.51" hpr="0.0 -45.5 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-83.32 9.91 62.61" hpr="0.0 -45.5 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-78.97 9.91 55.80" hpr="0.0 -66.3 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="movable" xyz="-81.70 9.91 57.45" hpr="0.0 -66.3 -0.0" scale="1.00 1.00 1.00"
+          shape="coneY" mass="45.0" model="BananaRT8.b3d"/>
+  <object type="animation" xyz="112.05 24.99 -48.52" hpr="-0.0 180.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztekHouse_a" tangents="true">
+  </object>
+  <object type="animation" xyz="100.96 25.00 -83.35" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztekHouse_a" tangents="true">
+  </object>
+  <object type="animation" xyz="57.92 10.54 47.79" hpr="-0.0 -94.1 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztekHouse_a" tangents="true">
+  </object>
+  <object type="animation" xyz="102.36 25.00 -53.91" hpr="-0.0 90.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHouse_b" tangents="true">
+  </object>
+  <object type="animation" xyz="130.63 25.00 -55.06" hpr="-0.0 90.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHouse_b" tangents="true">
+  </object>
+  <object type="animation" xyz="115.12 25.00 -83.20" hpr="-0.0 -90.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHouse_b" tangents="true">
+  </object>
+  <object type="animation" xyz="-73.24 26.69 -32.91" hpr="-0.0 149.2 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHut_a">
+  </object>
+  <object type="animation" xyz="-56.34 11.54 58.63" hpr="0.0 73.2 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHut_a">
+  </object>
+  <object type="animation" xyz="-6.28 26.55 -127.04" hpr="-0.0 171.3 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="aztecHut_a">
+  </object>
+  <object type="animation" xyz="0.84 25.50 -111.37" hpr="0.0 -0.0 0.0" scale="1.70 1.70 1.70" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="33.22 25.50 -78.99" hpr="0.0 -78.3 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="18.56 25.50 -65.78" hpr="-0.0 153.6 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-107.98 25.50 -30.71" hpr="-0.0 -121.5 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-97.71 25.50 -58.50" hpr="0.0 61.9 0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-163.85 25.50 -23.62" hpr="0.0 45.1 0.0" scale="1.70 1.70 1.70" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-72.75 25.50 5.14" hpr="-0.0 173.4 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-12.77 25.50 -21.85" hpr="-0.0 117.7 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="75.93 25.50 23.26" hpr="-0.0 -162.6 -0.0" scale="1.70 1.70 1.70" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="2.77 9.78 45.72" hpr="-0.0 153.6 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-74.36 9.90 42.90" hpr="-0.0 153.6 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-129.99 9.90 46.06" hpr="-0.0 127.6 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-18.09 9.90 103.82" hpr="0.0 -67.8 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-38.03 9.90 95.96" hpr="0.0 18.6 0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-163.81 9.90 93.96" hpr="0.0 -59.1 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="84.74 9.90 103.82" hpr="0.0 -67.8 -0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="140.96 9.90 65.93" hpr="-0.0 -142.0 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="183.96 0.45 -44.48" hpr="0.0 -67.8 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="179.88 1.95 -83.39" hpr="0.0 -67.8 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="155.60 1.95 -130.36" hpr="-0.0 -172.0 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="193.83 0.45 -148.61" hpr="-0.0 -177.3 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="cocoaTree_a">
+  </object>
+  <object type="animation" xyz="-58.58 24.30 -26.68" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-126.65 22.00 -22.50" hpr="-0.0 72.3 -0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-51.98 22.01 -78.63" hpr="0.0 120.6 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="103.47 22.01 13.38" hpr="-0.0 76.6 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="58.87 22.01 -54.03" hpr="-0.0 42.7 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-164.39 22.00 11.12" hpr="0.0 -61.6 0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-133.32 22.00 -79.83" hpr="-0.0 -144.0 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="40.58 22.00 -117.67" hpr="-0.0 178.2 -0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-42.96 9.27 65.00" hpr="-0.0 178.2 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="-115.49 9.27 74.75" hpr="0.0 87.3 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="29.11 9.27 103.11" hpr="0.0 87.3 0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="140.24 9.27 -8.74" hpr="0.0 32.5 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="157.08 9.27 39.67" hpr="0.0 -74.9 -0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="108.67 9.27 76.65" hpr="0.0 173.5 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="163.14 -1.21 -52.79" hpr="0.0 117.3 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="190.08 -1.21 -109.17" hpr="-0.0 82.0 -0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="180.26 -1.21 -127.54" hpr="-0.0 52.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="30.30 22.01 -37.74" hpr="0.0 137.8 0.0" scale="1.30 1.30 1.30" interaction="ghost"  lod_instance="true" lod_group="jungleTree_a" tangents="true">
+  </object>
+  <object type="animation" xyz="90.89 39.86 -105.89" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-162.48 44.36 192.82" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-171.59 41.28 177.37" hpr="-0.0 68.1 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-188.23 41.66 162.71" hpr="-0.0 89.6 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="196.98 39.74 121.72" hpr="-0.0 -161.2 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="205.37 40.26 101.18" hpr="0.0 177.3 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="216.97 41.15 87.50" hpr="0.0 109.2 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="253.38 34.50 -135.87" hpr="0.0 143.8 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="251.61 34.39 -118.02" hpr="-0.0 -148.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="256.39 33.26 -96.37" hpr="-0.0 -126.6 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-48.03 37.68 -100.20" hpr="0.0 143.8 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-68.89 44.91 -47.47" hpr="-0.0 64.3 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-45.74 39.38 16.08" hpr="0.0 129.5 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="7.77 42.10 -4.82" hpr="-0.0 85.7 -0.0" scale="1.20 1.20 1.20" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="19.72 39.54 -6.26" hpr="-0.0 1.6 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="9.53 38.98 -30.46" hpr="0.0 -67.4 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="84.96 38.74 -58.89" hpr="-0.0 40.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="86.96 38.71 -81.08" hpr="0.0 -0.0 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="106.41 14.90 -102.30" hpr="-0.0 -115.3 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="151.30 14.42 -83.81" hpr="0.0 -45.7 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="66.59 25.22 43.56" hpr="0.0 -45.7 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="65.52 25.06 54.38" hpr="-0.0 -153.3 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-3.91 25.00 66.17" hpr="-0.0 -153.3 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-73.64 24.82 61.71" hpr="0.0 -66.5 0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-87.50 24.26 55.50" hpr="-0.0 -144.2 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-19.67 25.14 38.14" hpr="-0.0 -144.2 -0.0" scale="1.00 1.00 1.00" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="22.45 31.14 136.32" hpr="-0.0 64.3 -0.0" scale="1.50 1.50 1.50" interaction="ghost"  lod_instance="true" lod_group="PalmTrunk">
+  </object>
+  <object type="animation" xyz="-30.97 0.16 139.95" hpr="-0.0 165.5 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="stklib_ReedBoat_a.b3d">
+  </object>
+  <object type="animation" xyz="-22.58 12.38 185.35" hpr="-0.0 -136.0 -0.0" scale="1.00 1.00 1.00" interaction="ghost" model="waterfall.b3d">
+  </object>
+  <sun  fog="true" fog-color="37 74 64" fog-start="15.00" fog-end="750.00" xyz="-642.22 673.75 -219.26" sun-specular="211 235 110" sun-diffuse="211 235 110" ambient="120 120 120"/>
+  <sky-box texture="SKY0005.png SKY0006.png skybox_aa.jpg skybox_aa.jpg skybox_aa.jpg skybox_aa.jpg"/>
+  <camera far="2000.0"/>
+  <checks>
+    <check-lap kind="lap" same-group="0" other-ids="1 2 3" />
+    <check-line kind="activate" other-ids="4 5 6" p1="-128.22 -39.37" p2="-142.23 -48.43"
+                min-height="24.90" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-128.22 -39.37" p2="-142.23 -48.43"
+                min-height="28.90" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="4 5 6" p1="-128.22 -39.37" p2="-142.23 -48.43"
+                min-height="32.90" same-group="1 2 3"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-91.60 -10.06" p2="-105.31 -5.32"
+                min-height="26.00" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-91.60 -10.06" p2="-105.31 -5.32"
+                min-height="30.00" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="7 8 9" p1="-91.60 -10.06" p2="-105.31 -5.32"
+                min-height="34.00" same-group="4 5 6"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="58.26 -4.09" p2="21.82 -1.27"
+                min-height="24.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="58.26 -4.09" p2="21.82 -1.27"
+                min-height="28.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="10 11 12" p1="58.26 -4.09" p2="21.82 -1.27"
+                min-height="32.90" same-group="7 8 9"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="-56.27 20.10" p2="-63.70 37.52"
+                min-height="9.83" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="-56.27 20.10" p2="-63.70 37.52"
+                min-height="13.83" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="13 14 15" p1="-56.27 20.10" p2="-63.70 37.52"
+                min-height="17.83" same-group="10 11 12"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-70.88 62.93" p2="-87.39 107.86"
+                min-height="9.84" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-70.88 62.93" p2="-87.39 107.86"
+                min-height="13.84" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="16 17 18" p1="-70.88 62.93" p2="-87.39 107.86"
+                min-height="17.84" same-group="13 14 15"/>
+    <check-line kind="activate" other-ids="19 20 21 22 23 24 25 26" p1="134.65 -131.36" p2="140.15 -105.54"
+                min-height="-0.17" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21 22 23 24 25 26" p1="134.65 -131.36" p2="140.15 -105.54"
+                min-height="3.83" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="19 20 21 22 23 24 25 26" p1="134.65 -131.36" p2="140.15 -105.54"
+                min-height="7.83" same-group="16 17 18"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="-0.23" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="3.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="7.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="11.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="15.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="19.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="23.77" same-group="19 20 21 22 23 24 25 26"/>
+    <check-line kind="activate" other-ids="0" p1="146.47 -85.00" p2="147.81 -51.52"
+                min-height="27.77" same-group="19 20 21 22 23 24 25 26"/>
+  </checks>
+  <end-cameras>
+    <camera type="static_follow_kart" xyz="-46.942719 31.181957 -64.891380" distance="25.0"/> <!-- Camera -->
+    <camera type="static_follow_kart" xyz="-141.973068 34.760502 -44.286667" distance="25.0"/> <!-- Camera.001 -->
+    <camera type="static_follow_kart" xyz="-133.492615 38.110859 20.387436" distance="20.0"/> <!-- Camera.002 -->
+    <camera type="static_follow_kart" xyz="-82.507141 38.110859 -12.506416" distance="30.0"/> <!-- Camera.003 -->
+    <camera type="static_follow_kart" xyz="3.597156 30.844286 -6.716274" distance="40.0"/> <!-- Camera.004 -->
+    <camera type="static_follow_kart" xyz="41.425087 30.844286 15.075903" distance="25.0"/> <!-- Camera.005 -->
+    <camera type="static_follow_kart" xyz="-49.978714 17.960545 45.297131" distance="50.0"/> <!-- Camera.006 -->
+    <camera type="static_follow_kart" xyz="-60.216927 17.308237 87.730202" distance="40.0"/> <!-- Camera.007 -->
+    <camera type="static_follow_kart" xyz="23.816582 10.732716 82.676201" distance="25.0"/> <!-- Camera.008 -->
+    <camera type="static_follow_kart" xyz="110.533867 5.978463 -51.295685" distance="35.0"/> <!-- Camera.009 -->
+    <camera type="static_follow_kart" xyz="141.443634 16.680532 -97.661087" distance="30.0"/> <!-- Camera.010 -->
+    <camera type="static_follow_kart" xyz="140.909271 26.027973 -65.064629" distance="30.0"/> <!-- Camera.011 -->
+    <camera type="static_follow_kart" xyz="45.407818 36.216068 -76.266586" distance="30.0"/> <!-- Camera.012 -->
+  </end-cameras>
+  <item x="-67.60" y="25.04" z="-84.91" />
+  <item x="-63.96" y="25.04" z="-89.52" />
+  <banana x="-59.40" y="25.00" z="-54.55" />
+  <banana x="-57.68" y="25.00" z="-67.15" />
+  <item x="-61.22" y="25.00" z="-65.81" />
+  <item x="-61.68" y="25.00" z="-59.71" />
+  <item x="-55.45" y="25.00" z="-62.69" />
+  <item x="-57.62" y="25.00" z="-59.33" />
+  <item x="-56.71" y="25.00" z="-52.98" />
+  <item x="-53.56" y="25.00" z="-55.83" />
+  <item x="-50.79" y="25.00" z="-58.63" />
+  <small-nitro x="-147.81" y="28.20" z="-23.34" />
+  <small-nitro x="-144.61" y="28.20" z="-22.71" />
+  <small-nitro x="-141.65" y="28.20" z="-22.04" />
+  <small-nitro x="-138.73" y="28.20" z="-21.45" />
+  <banana x="-84.38" y="27.16" z="-23.02" />
+  <item x="-55.77" y="28.19" z="-11.06" />
+  <item x="-57.87" y="28.19" z="-8.73" />
+  <item x="-60.20" y="28.19" z="-6.23" />
+  <item x="-62.30" y="28.19" z="-3.79" />
+  <small-nitro x="-13.71" y="26.58" z="-9.95" />
+  <small-nitro x="-11.80" y="26.58" z="-7.29" />
+  <small-nitro x="-9.82" y="26.58" z="-4.64" />
+  <small-nitro x="-7.84" y="26.58" z="-2.18" />
+  <banana x="19.94" y="12.67" z="52.58" />
+  <banana x="18.76" y="12.67" z="51.02" />
+  <banana x="22.07" y="12.67" z="51.68" />
+  <banana x="22.54" y="12.67" z="53.19" />
+  <banana x="24.58" y="12.67" z="51.92" />
+  <big-nitro x="47.08" y="26.97" z="-80.45" />
+  <small-nitro x="44.87" y="25.04" z="-83.53" />
+  <small-nitro x="25.85" y="26.33" z="-63.10" />
+  <small-nitro x="30.16" y="26.33" z="-63.45" />
+  <small-nitro x="32.89" y="26.33" z="-60.15" />
+  <small-nitro x="27.49" y="26.33" z="-59.13" />
+  <small-nitro x="27.61" y="26.33" z="-55.04" />
+  <small-nitro x="23.74" y="26.33" z="-56.00" />
+  <banana x="21.92" y="25.00" z="-58.62" />
+  <banana x="31.02" y="25.00" z="-66.74" />
+  <small-nitro x="31.24" y="26.33" z="-56.12" />
+  <item x="-12.27" y="10.00" z="56.72" />
+  <small-nitro x="-10.74" y="10.00" z="53.48" />
+  <banana x="-9.03" y="10.00" z="50.92" />
+  <small-nitro x="-7.72" y="10.00" z="48.31" />
+  <item x="-35.63" y="10.00" z="35.86" />
+  <banana x="-39.43" y="10.00" z="36.49" />
+  <banana x="-37.50" y="10.00" z="40.01" />
+  <small-nitro x="-41.08" y="10.00" z="40.75" />
+  <item x="-39.21" y="10.00" z="44.56" />
+  <small-nitro x="-90.29" y="10.00" z="24.86" />
+  <small-nitro x="-88.58" y="10.00" z="19.03" />
+  <item x="-99.76" y="10.00" z="60.04" />
+  <item x="-102.50" y="10.00" z="65.68" />
+  <banana x="130.14" y="0.87" z="-121.38" />
+  <item x="138.88" y="0.85" z="-123.35" />
+  <banana x="147.43" y="0.83" z="-123.05" />
+  <small-nitro x="155.09" y="0.89" z="-121.58" />
+  <banana x="161.57" y="0.83" z="-117.85" />
+  <item x="166.87" y="0.89" z="-113.43" />
+  <banana x="171.39" y="0.92" z="-106.36" />
+  <small-nitro x="173.45" y="0.92" z="-98.80" />
+  <banana x="173.35" y="0.88" z="-89.37" />
+  <banana x="118.82" y="8.99" z="-73.60" />
+  <banana x="118.89" y="8.99" z="-66.78" />
+  <item x="104.30" y="-1.11" z="-27.70" />
+  <item x="99.42" y="-1.11" z="-27.70" />
+  <item x="99.18" y="-1.11" z="-33.32" />
+  <item x="95.44" y="-1.11" z="-33.32" />
+  <item x="-22.88" y="10.00" z="85.33" />
+  <item x="-20.27" y="10.00" z="88.34" />
+  <item x="-23.90" y="10.00" z="90.10" />
+  <item x="-21.23" y="10.00" z="92.71" />
+  <item x="-24.87" y="10.00" z="94.59" />
+  <banana x="-103.28" y="27.58" z="-18.13" />
+  <banana x="-80.02" y="10.51" z="53.71" />
+  <banana x="-81.62" y="10.44" z="45.13" />
+  <default-start karts-per-row     ="2"
+                 forwards-distance ="3.00"
+                 sidewards-distance="3.00"
+                 upwards-distance  ="1.10"/>
+</scene>

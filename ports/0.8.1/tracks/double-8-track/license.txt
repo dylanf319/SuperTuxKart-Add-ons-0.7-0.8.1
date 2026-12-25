@@ -1,0 +1,9 @@
+Released under GNU GPL
+Name: Double-8 Track
+Author: P1ngvin
+Music - AugustUltraAmbience.ogg - "Hyper Ultra-Racing" by cynicmusic from https://opengameart.org/content/hyper-ultra-racing, license: CC0
+all textures taken from stk and editied by p1ngvin
+v1: fixed driveline
+v2: minor changes and additions)
+
+Port for 0.8.1 made by dylanf319

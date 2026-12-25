@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<!-- Generated with script from SVN rev Unknown -->
+<materials>
+  <material name="Asphalt005_1K-JPG_Color.jpg" slowdown-time="0.05" max-speed="0.85"/>
+  <material name="barrier.png">
+    <sfx filename="box.ogg" min_speed="5.00" max_speed="15.00" min_pitch="0.80" max_pitch="1.20" positional="Y" rolloff="0.10"/>
+  </material>
+  <material name="crowdtest-blue.png" compositing="test"/>
+  <material name="crowdtest-cyan.png" compositing="test"/>
+  <material name="crowdtest-green.png" compositing="test"/>
+  <material name="crowdtest-puruble.png" compositing="test"/>
+  <material name="crowdtest-red.png" compositing="test"/>
+  <material name="crowdtest-special.png" compositing="test"/>
+  <material name="crowdtest-white.png" compositing="test"/>
+  <material name="crowdtest-yellow.png" compositing="test"/>
+  <material name="crowdtest.png" compositing="test"/>
+  <material name="Grass001_1K-JPG_Color.jpg" slowdown-time="0.10" max-speed="0.60"/>
+  <material name="Ground080_1K-JPG_Color.jpg" slowdown-time="0.02" max-speed="0.25"/>
+  <material name="Puffy_bar.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="race-control-logo.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="race-direction.png" compositing="test"/>
+  <material name="rt4-many-rt.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="rt4-simple-logo.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="rt4-transparency.png" compositing="test" collision-detect="Y" collision-reaction="reset"/>
+  <material name="shto_2x1_sponsor.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="sp-black-wide.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="sp-green-wide.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="sp-orange-wide.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="sp-sky-wide.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="startline-wr.png" compositing="test"/>
+  <material name="stk_generic_grid_b.png" compositing="test"/>
+  <material name="stkflag_caldeiraFashion_a.jpg" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="stkflag_canyonJunctionRailway_a.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="stkflag_mandaravaMotors_a.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="stkflag_oceanicAirlinesAD_a.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="stkflag_stellacoffee_a.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="stkflag_transContPostAD_a.png" slowdown-time="0.20" max-speed="0.60"/>
+  <material name="zipperoni.png" compositing="test">
+    <zipper duration="3.5" max-speed-increase="15.0" fade-out-time="3.0" speed-gain="4.5"/>
+  </material>
+</materials>

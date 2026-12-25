@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<music title    = "Beast of Lokris"
+       composer = "Ruskerdax"
+       file     = "lokris.ogg"
+       gain     = "3.5"    />
